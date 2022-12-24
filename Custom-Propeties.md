@@ -61,7 +61,7 @@ a:hover{
 
 ## Media Queries
 
-Ik heb wat _@media queries_ gebruikt in het bouwen van mijn website. Eerste voorbeeld heb ik media gebruikt om navbar te laten verdwijnen.
+Ik heb wat _@media queries_ gebruikt in het bouwen van mijn website. Eerste voorbeeld heb ik media gebruikt om navbar te laten verdwijnen als je scherm kleiner wordt, voor nu heb ik de navbar niet echt nodig.
 
 **code:**
 
