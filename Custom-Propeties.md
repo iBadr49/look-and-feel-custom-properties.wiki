@@ -5,7 +5,7 @@ Ik heb paar variabelen aangemaakt voor de meeste voorkomende kleuren. <br>
 
 **Code:**
 
-```
+```css
 :root {
 --font: 'Montserrat';
 --geel: #f4eb34;
@@ -20,7 +20,8 @@ Ik heb paar variabelen aangemaakt voor de meeste voorkomende kleuren. <br>
 Ik heb wat tekst in mijn code geschreven om een stukje duidelijker te maken voor wat deze code is bedoeld. 
 
 **Code:**
-```
+
+```css
    /*--------------------INDEX-PAGINA----------------------- */
 
  /*---- Die terug BUTTON ----*/
@@ -65,7 +66,7 @@ Ik heb wat _@media queries_ gebruikt in het bouwen van mijn website. Eerste voor
 
 **code:**
 
-```
+```css
 @media only screen and (max-width: 1024px) {
   header nav{
     display: none;
