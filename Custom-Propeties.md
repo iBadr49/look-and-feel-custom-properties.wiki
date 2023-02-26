@@ -1,7 +1,7 @@
 # Custom Properties
 ## Dry
 
-Ik heb paar variabelen aangemaakt voor de meeste voorkomende kleuren. <br>
+Ik heb paar variabelen aangemaakt voor de meeste voorkomende kleuren, zie hieronder: <br>
 
 **Code:**
 
@@ -19,7 +19,7 @@ Ik heb paar variabelen aangemaakt voor de meeste voorkomende kleuren. <br>
 
 Ik heb wat tekst in mijn code geschreven om een stukje duidelijker te maken voor wat deze code is bedoeld. 
 
-**Code:**
+** Css Code:**
 
 ```css
    /*--------------------INDEX-PAGINA----------------------- */
@@ -62,7 +62,8 @@ a:hover{
 
 ## Media Queries
 
-Ik heb wat _@media queries_ gebruikt in het bouwen van mijn website. Eerste voorbeeld heb ik media gebruikt om navbar te laten verdwijnen als je scherm kleiner wordt, voor nu heb ik de navbar niet echt nodig.
+Ik heb wat @media queries gebruikt in het bouwen van mijn website. In de eerste code-voorbeeld, heb ik media queries gebruikt om de navbar te laten verdwijnen als je scherm kleiner wordt, voor nu heb ik de navbar nog niet nodig dus dit was mijn oplossing. <br>
+In de 2de voorbeeld zie je dat ik mediaqueries gebruik om mijn pagina responsive te maken. 
 
 **code:**
 
