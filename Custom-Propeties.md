@@ -68,6 +68,9 @@ Je kan ook zien dat ik mediaqueries gebruik om mijn pagina responsive te maken.
 **code:**
 
 ```css
+
+   /*------ Navbar -------- */
+
 @media only screen and (max-width: 1024px) {
   header nav{
     display: none;
@@ -78,11 +81,9 @@ Je kan ook zien dat ik mediaqueries gebruik om mijn pagina responsive te maken.
     padding: 0;
     width: 30px;
   }
-
   header nav ul li{
     margin-left: 0;
   }
-
   footer.social{
     display: none;
     
