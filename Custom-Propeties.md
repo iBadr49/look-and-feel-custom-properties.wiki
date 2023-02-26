@@ -63,7 +63,7 @@ a:hover{
 ## Media Queries
 
 Ik heb wat @media queries gebruikt in het bouwen van mijn website. In mijn code-voorbeeld, heb ik media queries gebruikt om de footer en de navbar te laten verdwijnen als je scherm kleiner wordt, voor nu heb ik de navbar nog niet nodig dus dit was mijn oplossing. <br>
-Je kan ook zien dat ik mediaqueries gebruik om mijn pagina responsive te maken. 
+Je kan ook zien dat ik mediaqueries gebruik om mijn pagina responsive te maken, ik zie ook dat ik niet genoeg tekst in mijn code heb staan om mijn code duidelijker te maken, dat ga ik nog doen. 
 
 **code:**
 
